@@ -1,5 +1,5 @@
 groq==0.37.1
-mcp[cli]==1.27.1
+mcp[cli]==1.30.0
 pydantic==2.13.1
 python-dotenv==1.2.2
 pydub==0.25.1

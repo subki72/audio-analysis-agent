@@ -74,7 +74,7 @@ markdown-it-py==4.3.0
     # via rich
 mccabe==0.7.0
     # via flake8
-mcp==1.27.1
+mcp==1.30.0
     # via audio-analysis-agent
 mdurl==0.1.2
     # via markdown-it-py
