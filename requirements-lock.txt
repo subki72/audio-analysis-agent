@@ -78,7 +78,7 @@ mcp==1.27.1
     # via audio-analysis-agent
 mdurl==0.1.2
     # via markdown-it-py
-packaging==26.3
+packaging==26.4
     # via pytest
 pluggy==1.7.0
     # via
